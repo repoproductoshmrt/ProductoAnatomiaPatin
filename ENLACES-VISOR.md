@@ -19,6 +19,7 @@ Cada módulo tiene 1 clase: iframe del visor en la descripción (modo HTML) + el
 | 10 | Bono 1 · La tabla de correcciones de la pista | La tabla de correcciones de la pista | 8 | `Capitulos/10 - Bono 1 - La tabla de correcciones de la pista.pdf` |
 | 11 | Bono 2 · Lesiones del patinador y cuándo derivar al médico | Lesiones del patinador y cuándo derivar al médico | 11 | `Capitulos/11 - Bono 2 - Lesiones del patinador y cuando derivar al medico.pdf` |
 | 12 | Bono 3 · Patinadores en crecimiento | Patinadores en crecimiento | 10 | `Capitulos/12 - Bono 3 - Patinadores en crecimiento.pdf` |
-| 13 | Bono 4 · Fuera de pista: 20 entrenamientos listos | Fuera de pista: 20 entrenamientos listos | 26 | `Capitulos/13 - Bono 4 - Fuera de pista 20 entrenamientos listos.pdf` |
+| 13 | Bono 4 · La clase de patín lista: 12 sesiones de 60 minutos | La clase de patín lista: 12 sesiones de 60 minutos | 20 | `Capitulos/13 - Bono 4 - La clase de patin lista 12 sesiones.pdf` |
 | 14 | Bono 5 · El kit de la entrenadora | El kit de la entrenadora | 11 | `Capitulos/14 - Bono 5 - El kit de la entrenadora.pdf` |
 | 15 | Felicitaciones | Felicitaciones | 3 | `Capitulos/15 - Felicitaciones.pdf` |
+| — | (Producto aparte, order bump) Preparación física · Fuera de pista | Fuera de pista: 20 entrenamientos listos | 26 | `Capitulos/16 - Preparacion fisica - Fuera de pista 20 entrenamientos listos.pdf` |
