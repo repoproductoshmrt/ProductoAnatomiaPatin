@@ -1,0 +1,162 @@
+[
+ {
+  "n": 0,
+  "modulo": "Bienvenida",
+  "clase": "Bienvenida",
+  "paginas": 3,
+  "archivo": "00 - Bienvenida.pdf",
+  "ruta": "Capitulos/00 - Bienvenida.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoAnatomiaPatin/viewer.html?file=Capitulos/00%20-%20Bienvenida.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 0.33
+ },
+ {
+  "n": 1,
+  "modulo": "La guía · Por dónde empezar",
+  "clase": "Por dónde empezar",
+  "paginas": 6,
+  "archivo": "01 - Guia - Inicio.pdf",
+  "ruta": "Capitulos/01 - Guia - Inicio.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoAnatomiaPatin/viewer.html?file=Capitulos/01%20-%20Guia%20-%20Inicio.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 0.43
+ },
+ {
+  "n": 2,
+  "modulo": "Cap. 1 · La base del cuerpo sobre ruedas",
+  "clase": "La base del cuerpo sobre ruedas",
+  "paginas": 18,
+  "archivo": "02 - Cap 1 - La base del cuerpo sobre ruedas.pdf",
+  "ruta": "Capitulos/02 - Cap 1 - La base del cuerpo sobre ruedas.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoAnatomiaPatin/viewer.html?file=Capitulos/02%20-%20Cap%201%20-%20La%20base%20del%20cuerpo%20sobre%20ruedas.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.07
+ },
+ {
+  "n": 3,
+  "modulo": "Cap. 2 · Filos, pasos y giros",
+  "clase": "Filos, pasos y giros",
+  "paginas": 36,
+  "archivo": "03 - Cap 2 - Filos, pasos y giros.pdf",
+  "ruta": "Capitulos/03 - Cap 2 - Filos, pasos y giros.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoAnatomiaPatin/viewer.html?file=Capitulos/03%20-%20Cap%202%20-%20Filos%2C%20pasos%20y%20giros.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.34
+ },
+ {
+  "n": 4,
+  "modulo": "Cap. 3 · Saltos",
+  "clase": "Saltos",
+  "paginas": 34,
+  "archivo": "04 - Cap 3 - Saltos.pdf",
+  "ruta": "Capitulos/04 - Cap 3 - Saltos.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoAnatomiaPatin/viewer.html?file=Capitulos/04%20-%20Cap%203%20-%20Saltos.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.67
+ },
+ {
+  "n": 5,
+  "modulo": "Cap. 4 · Trompos",
+  "clase": "Trompos",
+  "paginas": 32,
+  "archivo": "05 - Cap 4 - Trompos.pdf",
+  "ruta": "Capitulos/05 - Cap 4 - Trompos.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoAnatomiaPatin/viewer.html?file=Capitulos/05%20-%20Cap%204%20-%20Trompos.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.39
+ },
+ {
+  "n": 6,
+  "modulo": "Cap. 5 · Posiciones y espirales",
+  "clase": "Posiciones y espirales",
+  "paginas": 22,
+  "archivo": "06 - Cap 5 - Posiciones y espirales.pdf",
+  "ruta": "Capitulos/06 - Cap 5 - Posiciones y espirales.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoAnatomiaPatin/viewer.html?file=Capitulos/06%20-%20Cap%205%20-%20Posiciones%20y%20espirales.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 0.93
+ },
+ {
+  "n": 7,
+  "modulo": "Cap. 6 · Figuras obligatorias",
+  "clase": "Figuras obligatorias",
+  "paginas": 14,
+  "archivo": "07 - Cap 6 - Figuras obligatorias.pdf",
+  "ruta": "Capitulos/07 - Cap 6 - Figuras obligatorias.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoAnatomiaPatin/viewer.html?file=Capitulos/07%20-%20Cap%206%20-%20Figuras%20obligatorias.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 0.73
+ },
+ {
+  "n": 8,
+  "modulo": "Cap. 7 · Danza y parejas",
+  "clase": "Danza y parejas",
+  "paginas": 24,
+  "archivo": "08 - Cap 7 - Danza y parejas.pdf",
+  "ruta": "Capitulos/08 - Cap 7 - Danza y parejas.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoAnatomiaPatin/viewer.html?file=Capitulos/08%20-%20Cap%207%20-%20Danza%20y%20parejas.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.4
+ },
+ {
+  "n": 9,
+  "modulo": "Cap. 8 · Patinadores en crecimiento e hipermóviles",
+  "clase": "Patinadores en crecimiento e hipermóviles",
+  "paginas": 11,
+  "archivo": "09 - Cap 8 - Patinadores en crecimiento e hipermoviles.pdf",
+  "ruta": "Capitulos/09 - Cap 8 - Patinadores en crecimiento e hipermoviles.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoAnatomiaPatin/viewer.html?file=Capitulos/09%20-%20Cap%208%20-%20Patinadores%20en%20crecimiento%20e%20hipermoviles.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 0.7
+ },
+ {
+  "n": 10,
+  "modulo": "Bono 1 · La tabla de correcciones de la pista",
+  "clase": "La tabla de correcciones de la pista",
+  "paginas": 8,
+  "archivo": "10 - Bono 1 - La tabla de correcciones de la pista.pdf",
+  "ruta": "Capitulos/10 - Bono 1 - La tabla de correcciones de la pista.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoAnatomiaPatin/viewer.html?file=Capitulos/10%20-%20Bono%201%20-%20La%20tabla%20de%20correcciones%20de%20la%20pista.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.28
+ },
+ {
+  "n": 11,
+  "modulo": "Bono 2 · Lesiones del patinador y cuándo derivar al médico",
+  "clase": "Lesiones del patinador y cuándo derivar al médico",
+  "paginas": 11,
+  "archivo": "11 - Bono 2 - Lesiones del patinador y cuando derivar al medico.pdf",
+  "ruta": "Capitulos/11 - Bono 2 - Lesiones del patinador y cuando derivar al medico.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoAnatomiaPatin/viewer.html?file=Capitulos/11%20-%20Bono%202%20-%20Lesiones%20del%20patinador%20y%20cuando%20derivar%20al%20medico.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 0.85
+ },
+ {
+  "n": 12,
+  "modulo": "Bono 3 · Patinadores en crecimiento",
+  "clase": "Patinadores en crecimiento",
+  "paginas": 10,
+  "archivo": "12 - Bono 3 - Patinadores en crecimiento.pdf",
+  "ruta": "Capitulos/12 - Bono 3 - Patinadores en crecimiento.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoAnatomiaPatin/viewer.html?file=Capitulos/12%20-%20Bono%203%20-%20Patinadores%20en%20crecimiento.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 0.58
+ },
+ {
+  "n": 13,
+  "modulo": "Bono 4 · Fuera de pista: 20 entrenamientos listos",
+  "clase": "Fuera de pista: 20 entrenamientos listos",
+  "paginas": 26,
+  "archivo": "13 - Bono 4 - Fuera de pista 20 entrenamientos listos.pdf",
+  "ruta": "Capitulos/13 - Bono 4 - Fuera de pista 20 entrenamientos listos.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoAnatomiaPatin/viewer.html?file=Capitulos/13%20-%20Bono%204%20-%20Fuera%20de%20pista%2020%20entrenamientos%20listos.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.03
+ },
+ {
+  "n": 14,
+  "modulo": "Bono 5 · El kit de la entrenadora",
+  "clase": "El kit de la entrenadora",
+  "paginas": 11,
+  "archivo": "14 - Bono 5 - El kit de la entrenadora.pdf",
+  "ruta": "Capitulos/14 - Bono 5 - El kit de la entrenadora.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoAnatomiaPatin/viewer.html?file=Capitulos/14%20-%20Bono%205%20-%20El%20kit%20de%20la%20entrenadora.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 0.51
+ },
+ {
+  "n": 15,
+  "modulo": "Felicitaciones",
+  "clase": "Felicitaciones",
+  "paginas": 3,
+  "archivo": "15 - Felicitaciones.pdf",
+  "ruta": "Capitulos/15 - Felicitaciones.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoAnatomiaPatin/viewer.html?file=Capitulos/15%20-%20Felicitaciones.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 0.5
+ }
+]
