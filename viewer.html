@@ -178,6 +178,27 @@
       }
     })();
 
+    // ====== Buscador de errores (solo en las clases de AP01) ======
+    if(/^Capitulos\/(0\d|1[0-5]) - (?!Bono 4 - Fuera)/.test(fileParam||"")){
+      const b=document.createElement("button"); b.type="button";
+      b.textContent="🔎 Buscador de errores";
+      b.style.cssText="margin-left:auto;background:#FFD21F;color:#1B3A2E;border:1px solid #E0B400;border-radius:4px;font-weight:600;min-height:36px";
+      const o=document.createElement("div");
+      o.style.cssText="position:fixed;inset:0;z-index:10000;background:#E6EFE9;display:none;flex-direction:column";
+      o.innerHTML='<button type="button" style="margin:6px;padding:10px;background:#1B3A2E;color:#fff;border:0;border-radius:4px;font:600 15px system-ui;cursor:pointer">← Volver a la clase</button>';
+      o.firstChild.onclick=()=>{o.style.display="none"};
+      b.onclick=()=>{
+        if(!o.querySelector("iframe")){
+          const f=document.createElement("iframe");
+          f.src="Edicion2027/buscador.html"; f.title="Buscador de errores";
+          f.style.cssText="flex:1;width:100%;border:0"; o.appendChild(f);
+        }
+        o.style.display="flex";
+      };
+      document.getElementById("controls").appendChild(b);
+      document.body.appendChild(o);
+    }
+
     // ====== Zoom (funciones) ======
     function zoomIn(){ currentScale = Math.min(currentScale + 0.1, 3); rerenderAll(); }
     function zoomOut(){ currentScale = Math.max(currentScale - 0.1, 0.5); rerenderAll(); }
